@@ -52,7 +52,7 @@ The double root at $u=1/3$ gives the critical impact parameter $3\sqrt{3}$. V4 i
 On the sky $x=b\sin\alpha$ points right and $y=b\cos\alpha$ points up. The ray's direction from the centre has vertical component $\cos i\cos\psi+(y/b)\sin i\sin\psi$. Its first two zeros occur at
 
 $$
-\psi_1=\operatorname{atan2}(b\cos i,-y\sin i), \qquad \psi_2=\psi_1+\pi.
+\psi_1=\mathrm{atan2}(b\cos i,-y\sin i), \qquad \psi_2=\psi_1+\pi.
 $$
 
 The first crossing with $6\le r\le R_{\rm out}$ wins. A ray that passes through the central opening or outside the rim can still reach the disc at the second crossing. Capture and escape end the ray. Higher orders are omitted.
